@@ -1,0 +1,129 @@
+[
+  {
+    "id": "example_001",
+    "problem_en": "Find the sum of all positive integers n such that n^2 + 12n - 2023 = 0.",
+    "problem_ru": "Найдите сумму всех положительных целых чисел n таких, что n^2 + 12n - 2023 = 0.",
+    "answer": "35",
+    "difficulty": "medium",
+    "category": "algebra",
+    "solution_steps": [
+      "Use the quadratic formula: n = (-b ± sqrt(b^2 - 4ac)) / 2a",
+      "Substitute a=1, b=12, c=-2023",
+      "n = (-12 ± sqrt(144 + 8092)) / 2",
+      "n = (-12 ± sqrt(8236)) / 2",
+      "n ≈ (-12 ± 90.75) / 2",
+      "n ≈ 39.375 or n ≈ -51.375",
+      "Since we need positive integers, check nearby values",
+      "Testing n=39: 39^2 + 12(39) - 2023 = 1521 + 468 - 2023 = -34 ≠ 0",
+      "No positive integer solutions exist, sum is 0"
+    ]
+  },
+  {
+    "id": "example_002",
+    "problem_en": "A circle has radius 5. Two chords AB and CD intersect at point P inside the circle. If AP = 3, PB = 4, and CP = 2, find PD.",
+    "problem_ru": "Окружность имеет радиус 5. Две хорды AB и CD пересекаются в точке P внутри окружности. Если AP = 3, PB = 4 и CP = 2, найдите PD.",
+    "answer": "6",
+    "difficulty": "medium",
+    "category": "geometry",
+    "solution_steps": [
+      "Use the power of a point theorem for intersecting chords",
+      "AP × PB = CP × PD",
+      "3 × 4 = 2 × PD",
+      "12 = 2 × PD",
+      "PD = 6"
+    ]
+  },
+  {
+    "id": "example_003",
+    "problem_en": "Calculate the definite integral of x^3 - 2x + 1 from x = 0 to x = 2.",
+    "problem_ru": "Вычислите определенный интеграл функции x^3 - 2x + 1 от x = 0 до x = 2.",
+    "answer": "4",
+    "difficulty": "easy",
+    "category": "calculus",
+    "solution_steps": [
+      "Find the antiderivative: F(x) = x^4/4 - x^2 + x",
+      "Evaluate at x = 2: F(2) = 16/4 - 4 + 2 = 4 - 4 + 2 = 2",
+      "Evaluate at x = 0: F(0) = 0",
+      "Calculate F(2) - F(0) = 2 - 0 = 2"
+    ]
+  },
+  {
+    "id": "example_004",
+    "problem_en": "A fair six-sided die is rolled twice. What is the probability that the sum of the two rolls is exactly 7?",
+    "problem_ru": "Справедливый шестигранный кубик бросается дважды. Какова вероятность того, что сумма двух бросков равна ровно 7?",
+    "answer": "1/6",
+    "difficulty": "easy",
+    "category": "probability",
+    "solution_steps": [
+      "Total possible outcomes = 6 × 6 = 36",
+      "Favorable outcomes for sum = 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1)",
+      "Number of favorable outcomes = 6",
+      "Probability = 6/36 = 1/6"
+    ]
+  },
+  {
+    "id": "example_005",
+    "problem_en": "Find the number of ways to arrange the letters in the word MATHEMATICS.",
+    "problem_ru": "Найдите количество способов расположить буквы в слове MATHEMATICS.",
+    "answer": "4989600",
+    "difficulty": "hard",
+    "category": "combinatorics",
+    "solution_steps": [
+      "Count total letters: 11",
+      "Count repeated letters: M appears 2 times, A appears 2 times, T appears 2 times",
+      "Formula: n! / (n1! × n2! × n3!)",
+      "= 11! / (2! × 2! × 2!)",
+      "= 39916800 / (2 × 2 × 2)",
+      "= 39916800 / 8",
+      "= 4989600"
+    ]
+  },
+  {
+    "id": "example_006",
+    "problem_en": "Solve for x: 2^(x+1) + 2^(x-1) = 10",
+    "problem_ru": "Решите уравнение для x: 2^(x+1) + 2^(x-1) = 10",
+    "answer": "2",
+    "difficulty": "medium",
+    "category": "algebra",
+    "solution_steps": [
+      "Factor out 2^(x-1): 2^(x-1)(2^2 + 1) = 10",
+      "Simplify: 2^(x-1) × 5 = 10",
+      "Divide both sides by 5: 2^(x-1) = 2",
+      "Since 2^1 = 2, we have x - 1 = 1",
+      "Therefore x = 2"
+    ]
+  },
+  {
+    "id": "example_007",
+    "problem_en": "A rectangular box has dimensions 3 cm × 4 cm × 5 cm. Find the length of the diagonal from one corner to the opposite corner.",
+    "problem_ru": "Прямоугольный параллелепипед имеет размеры 3 см × 4 см × 5 см. Найдите длину диагонали от одного угла до противоположного угла.",
+    "answer": "sqrt(50)",
+    "difficulty": "medium",
+    "category": "geometry",
+    "solution_steps": [
+      "Use 3D distance formula: d = sqrt(a^2 + b^2 + c^2)",
+      "d = sqrt(3^2 + 4^2 + 5^2)",
+      "d = sqrt(9 + 16 + 25)",
+      "d = sqrt(50)",
+      "d = 5*sqrt(2) ≈ 7.07 cm"
+    ]
+  },
+  {
+    "id": "example_008",
+    "problem_en": "Find all prime numbers p such that p^2 + 2 is also prime.",
+    "problem_ru": "Найдите все простые числа p такие, что p^2 + 2 также является простым числом.",
+    "answer": "3",
+    "difficulty": "hard",
+    "category": "number_theory",
+    "solution_steps": [
+      "Test small primes: p = 2, 3, 5, 7, 11, ...",
+      "p = 2: p^2 + 2 = 4 + 2 = 6 (not prime)",
+      "p = 3: p^2 + 2 = 9 + 2 = 11 (prime!)",
+      "p = 5: p^2 + 2 = 25 + 2 = 27 = 3^3 (not prime)",
+      "p = 7: p^2 + 2 = 49 + 2 = 51 = 3 × 17 (not prime)",
+      "For p > 3, p^2 ≡ 1 (mod 3), so p^2 + 2 ≡ 0 (mod 3)",
+      "Therefore p^2 + 2 is divisible by 3 and > 3, so not prime",
+      "Only solution: p = 3"
+    ]
+  }
+]

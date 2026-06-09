@@ -1,0 +1,109 @@
+# HERALD Configuration File
+
+# Model Configuration
+models:
+  numina_math:
+    name: "AI-MO/NuminaMath-7B-TIR"
+    device: "cuda:0"
+    quantization: 8
+    weight: 0.78
+
+  gpt4:
+    name: "gpt-4o"
+    api_key_env: "OPENAI_API_KEY"
+    weight: 0.15
+
+  mistral_router:
+    name: "mistralai/Mistral-7B-v0.1"
+    device: "cuda:1"
+    quantization: 8
+    weight: 0.07
+
+# Training Configuration
+training:
+  batch_size: 8
+  gradient_accumulation_steps: 4
+  learning_rate: 2.0e-5
+  num_epochs: 5
+  warmup_steps: 100
+  max_grad_norm: 1.0
+
+  # Progressive curriculum stages
+  curriculum_stages:
+    - name: "format_adaptation"
+      epochs: 1
+      lambda_consistency: 0.1
+      lambda_retention: 0.5
+    - name: "intermediate_problems"
+      epochs: 2
+      lambda_consistency: 0.3
+      lambda_retention: 0.3
+    - name: "advanced_problems"
+      epochs: 2
+      lambda_consistency: 0.5
+      lambda_retention: 0.2
+
+# Fine-tuning parameters
+fine_tuning:
+  epsilon: 1.0e-6
+  alpha_bilingual: 0.7
+  fisher_samples: 1000
+
+# Confidence calibration
+calibration:
+  num_bins: 15
+  gamma: 1.5
+  validation_split: 0.1
+
+# Ensemble configuration
+ensemble:
+  num_models: 3
+  voting_iterations: 48
+  entropy_threshold: 0.1
+  entropy_delta: 0.01
+  early_stopping: true
+
+# Tool augmentation
+tool_augmentation:
+  actions: ["reason", "compute", "hybrid"]
+  reward_weights:
+    correct: 0.7
+    efficiency: 0.2
+    elegance: 0.1
+  gamma_rl: 0.99
+  epsilon_greedy: 0.1
+
+# Knowledge distillation
+distillation:
+  temperature: 4.0
+  alpha: 0.3
+  training_steps: 3000
+
+# Data preprocessing
+preprocessing:
+  alignment_threshold: 0.85
+  num_categories: 12
+  num_subcategories: 47
+  augmentation_factor: 3.2
+  epsilon_variation: 0.1
+
+# Evaluation
+evaluation:
+  num_runs: 10
+  test_split: 0.1
+  metrics: ["accuracy", "pcs", "consistency", "efficiency", "tue"]
+
+# Paths
+paths:
+  data_dir: "./data"
+  model_dir: "./models"
+  output_dir: "./outputs"
+  cache_dir: "./cache"
+  log_dir: "./logs"
+
+# Logging
+logging:
+  use_wandb: true
+  use_tensorboard: true
+  log_interval: 10
+  save_interval: 500

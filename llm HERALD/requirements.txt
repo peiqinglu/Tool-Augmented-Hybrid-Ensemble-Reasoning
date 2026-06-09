@@ -1,0 +1,51 @@
+# Core dependencies
+torch>=2.0.0
+transformers>=4.35.0
+openai>=1.3.0
+anthropic>=0.7.0
+
+# Math and scientific computing
+numpy>=1.24.0
+scipy>=1.10.0
+sympy>=1.12
+
+# Machine learning utilities
+scikit-learn>=1.3.0
+sentence-transformers>=2.2.0
+
+# Language processing
+sentencepiece>=0.1.99
+tokenizers>=0.15.0
+
+# Multilingual support
+transformers[sentencepiece]
+
+# Reinforcement learning
+gym>=0.26.0
+stable-baselines3>=2.0.0
+
+# Data processing
+pandas>=2.0.0
+datasets>=2.14.0
+
+# Model optimization
+bitsandbytes>=0.41.0
+accelerate>=0.24.0
+peft>=0.6.0
+
+# API and utilities
+requests>=2.31.0
+tqdm>=4.66.0
+python-dotenv>=1.0.0
+
+# Evaluation
+rouge-score>=0.1.2
+nltk>=3.8.1
+
+# Configuration
+pyyaml>=6.0
+hydra-core>=1.3.0
+
+# Logging and monitoring
+wandb>=0.15.0
+tensorboard>=2.14.0
